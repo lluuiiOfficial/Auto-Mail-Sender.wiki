@@ -6,8 +6,8 @@
 
 ### 3. Setup your gmail account for the program to use 
    1. First, you need to enable 2-Step Verification. Just go to your Google Account > Security > Signing in to Google, and select 2-Step Verification and follow the instruction.
-   2. Next, create an app password. Just select ‘App passwords’ under ‘2-Step Verification’ and you will see a window as follows. Select ‘Other’ in the ‘Select app’ dropdown.
-   3. And enter a name, e.g. Python, and click ‘GENERATE’. Note this name has no link to the Python script and it could be anything.
+   2. Next, create an app password. Just select ‘App passwords’ under ‘2-Step Verification’. Select ‘Other’ in the ‘Select app’ dropdown.
+   3. Enter a name, e.g. Python, and click ‘GENERATE’. Note this name has no link to the Python script and it could be anything.
    4.  Then you will get a new app password. Copy and save the 16-character password without space, e.g. xnwbjmgvjeeevlgc, to use in your Python script.
 
 ### 4. Replace values in the code by your own (your open the code with notepad or other programs)
